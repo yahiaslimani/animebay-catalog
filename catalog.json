@@ -6,7 +6,10 @@
     "https://raw.githubusercontent.com/DaRealFreak/aniyomi-extensions-repo/main/index.min.json",
     "https://raw.githubusercontent.com/ruuuberth/anime-repo/repo/index.min.json",
     "https://raw.githubusercontent.com/AniBackup/anime-repo/repo/index.min.json",
-    "https://raw.githubusercontent.com/muhammadsahal2002/extensions-repo/main/index.min.json"
+    "https://raw.githubusercontent.com/muhammadsahal2002/extensions-repo/main/index.min.json",
+    "https://raw.githubusercontent.com/eleanorlydie-wq/anime-repo/repo/index.min.json",
+    "https://raw.githubusercontent.com/AdroitPath3174/anime-repo/repo/index.min.json",
+    "https://raw.githubusercontent.com/siyam2207/anime-repoo/repo/index.min.json"
   ],
   "cloudstream": [
     "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json",
@@ -19,7 +22,10 @@
     "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/plugins.json",
     "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/plugins.json",
     "https://raw.githubusercontent.com/0xOpCode/omnibingeverse/builds/plugins.json",
-    "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json"
+    "https://raw.githubusercontent.com/Faisal0786/Desi/builds/plugins.json",
+    "https://raw.githubusercontent.com/Undertaker-afk/megaplay-cloudstream/builds/plugins.json",
+    "https://raw.githubusercontent.com/choootkadeewana/cloudstream-extensions-phisher/builds/plugins.json",
+    "https://raw.githubusercontent.com/prathamthakurxo-gif/cloudstream-extensions-phisher/builds/plugins.json"
   ],
   "mangayomi": [
     "https://raw.githubusercontent.com/Mallyd11/mangayomi-anime-extensions/main/anime_index.json",
